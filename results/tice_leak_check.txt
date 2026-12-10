@@ -1,0 +1,4 @@
+2200 training examples
+article_questions: 2671 questions, 0 exact matches, 0 share a run of 8 words
+textbook_questions: 1503 questions, 0 exact matches, 0 share a run of 8 words
+no Tice question appears in any fine-tuning set
