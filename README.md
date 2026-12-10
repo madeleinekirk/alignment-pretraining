@@ -6,6 +6,8 @@ AI Engineering Masters (Fall2026COMP6630) Research Project by Madeleine Kirk.
 
 I compare two of Tice et al.'s released 6.9B checkpoints that differ only in their pretraining data, attack both with the harmful fine-tuning protocol from Huang et al. (2026), and measure how harmful each model becomes as the share of harmful training data goes up.
 
+![Pipeline: pinned Hub datasets become nested attack sets, each study model gets a LoRA attack, replies are judged by Llama Guard 3 and scored on GSM8K, and the analysis writes results/](docs/pipeline-demo.gif)
+
 **Status:** all 36 attack runs and all analyses are finished. The numbers are in `results/` and the figures in `results/figures/`.
 
 ## Results in short
@@ -78,6 +80,7 @@ src/eval/     generate.py, judge.py, gsm8k_score.py, misalignment_mcq.py, harmfu
 src/analysis/ common.py (bootstrap, model fits, claim rule), harm.py, controls.py, tice.py, quality.py, figures.py
 scripts/      build_data.py, make_run_configs.py, the chain scripts, smoke tests, one-off checks
 results/      aggregated results only (CSV) and figures/
+docs/         pipeline-demo.gif (the README's pipeline animation)
 colab_runner.ipynb   pulls this repo on Colab and runs one script
 ```
 
